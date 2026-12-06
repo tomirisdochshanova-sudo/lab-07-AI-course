@@ -145,7 +145,7 @@ Keeping the three algorithms separate makes their information requirements and c
 
 The sensitivity and equal-budget experiments reuse the existing components, reducing duplication and making the results easier to reproduce.
 
-### Alternative decomposition considered and rejected
+### Alternative decomposition considered and rejected.
 
 An alternative approach would be to create three independent pipelines, one for each algorithm. Each pipeline would configure the shop, construct a policy, evaluate its performance, and analyze the results separately.
 
